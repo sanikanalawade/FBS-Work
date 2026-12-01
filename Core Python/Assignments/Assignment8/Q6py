@@ -1,0 +1,14 @@
+# Q5.Write program to find print following fibonaccic series using function
+# 1 1 2 3 4 5 8 --n term
+
+def fibanoci(n):
+    a=-1
+    b=1
+    for i in range(n):
+        c=a+b
+        a=b
+        b=c
+    return c
+n=int(input("Enter Number:"))
+res=fibanoci(n)
+print(res)
